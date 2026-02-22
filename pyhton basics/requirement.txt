@@ -1,0 +1,46 @@
+AI course or certificate
+data statics and data cleaning and preprocessing
+build ai models
+simple ai projects
+cv
+and apply
+
+
+python beginner
+ 
+basic syntax rules
+## case sensitivity ( ## single line comment)
+'''for multi line comments'''  (''' abcd ''' for multi line comments)
+
+#use a backslash (\) to continue to the next line
+total=1+3+3+3+3+6\
+4+5+
+
+print(total)=xx
+
+
+#in a single line comment we use multiple statement
+x=3;y=10;z=x+y
+print(z)
+
+variables
+
+
+##understanding variable types
+## python is dynamically typed, type of a variable is determined at runtime
+age=23 #int
+height=6.1#float
+namae="krish"#string
+is_student=true#bool
+
+
+#dynamic typing
+#python allows the type of a variable to change as the program executes
+var=10
+print(var,type(var))
+var="hello"
+print(var,type(var))
+var=3.24
+print(vae,type(var))
+
+data types in python
